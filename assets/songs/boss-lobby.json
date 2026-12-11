@@ -1,0 +1,95 @@
+{
+  "title": "UUUMPIRE Boss Lobby (Spotlight)",
+  "bpm": 200,
+  "stepsPerBar": 8,
+  "key": "Dm",
+  "source": "original",
+  "tracks": {
+    "lead": {
+      "type": "pulse",
+      "duty": 0.5,
+      "vol": 0.05,
+      "bars": [
+        "d5 . . . . . . .",
+        "f5 . . . e5 . . .",
+        "d5 . . . . . . .",
+        "c#5 . . . . . . .",
+        "a5 . a5 . a5 . g5 f5",
+        "a5 . d6 . c6 . a5 .",
+        "a#5 . a5 . g5 . f5 .",
+        "e5 . c#5 . e5 . a5 ."
+      ]
+    },
+    "arp": {
+      "type": "pulse",
+      "duty": 0.125,
+      "vol": 0.026,
+      "bars": [
+        "d4 f4 a4 d5 a4 f4 d4 f4",
+        "d4 f4 a4 d5 a4 f4 d4 f4",
+        "a#3 d4 f4 a#4 f4 d4 a#3 d4",
+        "a3 c#4 e4 a4 e4 c#4 a3 c#4",
+        "d4 f4 a4 d5 a4 f4 d4 f4",
+        "d4 f4 a4 d5 a4 f4 d4 f4",
+        "a#3 d4 f4 a#4 f4 d4 a#3 d4",
+        "a3 c#4 e4 a4 e4 c#4 a3 c#4"
+      ]
+    },
+    "bass": {
+      "type": "triangle",
+      "vol": 0.11,
+      "bars": [
+        "d2 . . . d2 . . .",
+        "d2 . . . d2 . c2 .",
+        "a#1 . . . a#1 . . .",
+        "a1 . . . a1 . . .",
+        "d2 . . . d2 . . .",
+        "d2 . . . d2 . c2 .",
+        "a#1 . . . a#1 . . .",
+        "a1 . . . a1 . c#2 ."
+      ]
+    },
+    "kick": {
+      "type": "noise",
+      "vol": 0.05,
+      "bars": [
+        "K - K - K - K -",
+        "K - K - K - K -",
+        "K - K - K - K -",
+        "K - K - K - K -",
+        "K - K - K - K -",
+        "K - K - K - K -",
+        "K - K - K - K -",
+        "K - K - K - K -"
+      ]
+    },
+    "hats": {
+      "type": "noise",
+      "vol": 0.032,
+      "bars": [
+        "- h - h - h - h",
+        "- h - h - h - h",
+        "- h - h - h - h",
+        "- h - h - h - h",
+        "- h - h - h - h",
+        "- h - h - h - h",
+        "- h - h - h - h",
+        "- h - h - h - h"
+      ]
+    },
+    "snare": {
+      "type": "noise",
+      "vol": 0.042,
+      "bars": [
+        "- - - - - - - -",
+        "- - - - - - - -",
+        "- - - - - - - -",
+        "- - - - - - S S",
+        "- - S - - - S -",
+        "- - S - - - S -",
+        "- - S - - - S -",
+        "S - S - S S S S"
+      ]
+    }
+  }
+}
