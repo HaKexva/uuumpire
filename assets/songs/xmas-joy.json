@@ -1,0 +1,102 @@
+{
+  "title": "Joy to the World (Minors 6-9)",
+  "bpm": 164,
+  "stepsPerBar": 8,
+  "key": "D",
+  "source": "Lowell Mason / Handel (1839)",
+  "tracks": {
+    "lead": {
+      "type": "pulse",
+      "duty": 0.5,
+      "vol": 0.052,
+      "midiProgram": 56,
+      "bars": [
+        "d6 . . . c#6 . . b5",
+        "a5 . . . . . g5 .",
+        "f#5 . . . e5 . . .",
+        "d5 . . . . . a5 .",
+        "b5 . . . . . b5 .",
+        "c#6 . . . . . c#6 .",
+        "d6 . . . . . d6 .",
+        "d6 . c#6 . b5 . a5 .",
+        "a5 . . g5 f#5 . d6 .",
+        "d6 . c#6 . b5 . a5 .",
+        "a5 . . g5 f#5 . f#5 .",
+        "f#5 . f#5 . f#5 g5 a5 .",
+        "g5 f#5 e5 . e5 . e5 f#5",
+        "g5 . f#5 e5 d5 . d6 .",
+        "b5 . a5 g5 f#5 . e5 .",
+        "d5 . . . . . - -"
+      ]
+    },
+    "harmony": {
+      "type": "pulse",
+      "duty": 0.25,
+      "vol": 0.026,
+      "midiProgram": 61,
+      "bars": [
+        "- f#4 - a4 - f#4 - a4",
+        "- f#4 - a4 - f#4 - a4",
+        "- c#4 - e4 - c#4 - e4",
+        "- f#4 - a4 - f#4 - a4",
+        "- b3 - d4 - b3 - d4",
+        "- c#4 - e4 - c#4 - e4",
+        "- f#4 - a4 - f#4 - a4",
+        "- f#4 - a4 - f#4 - a4",
+        "- f#4 - a4 - f#4 - a4",
+        "- f#4 - a4 - f#4 - a4",
+        "- f#4 - a4 - f#4 - a4",
+        "- c#4 - e4 - c#4 - e4",
+        "- c#4 - e4 - c#4 - e4",
+        "- f#4 - a4 - f#4 - a4",
+        "- c#4 - e4 - c#4 - e4",
+        "- f#4 - a4 - f#4 - a4"
+      ]
+    },
+    "bass": {
+      "type": "triangle",
+      "vol": 0.095,
+      "midiProgram": 58,
+      "bars": [
+        "d2 - a2 - d2 - a2 -",
+        "d2 - a2 - d2 - a2 -",
+        "a2 - e2 - a2 - e2 -",
+        "d2 - a2 - d2 - a2 -",
+        "g2 - d3 - g2 - d3 -",
+        "a2 - e2 - a2 - e2 -",
+        "d2 - a2 - d2 - a2 -",
+        "d2 - a2 - d2 - a2 -",
+        "d2 - a2 - d2 - a2 -",
+        "d2 - a2 - d2 - a2 -",
+        "d2 - a2 - d2 - a2 -",
+        "a2 - e2 - a2 - e2 -",
+        "a2 - e2 - a2 - e2 -",
+        "d2 - a2 - d2 - a2 -",
+        "a2 - e2 - a2 - e2 -",
+        "d2 - a2 - d2 - a2 -"
+      ]
+    },
+    "drums": {
+      "type": "noise",
+      "vol": 0.036,
+      "bars": [
+        "K h S h K h S h",
+        "K h S h K h S h",
+        "K h S h K h S h",
+        "K h S h K h S S",
+        "K h S h K h S h",
+        "K h S h K h S h",
+        "K h S h K h S h",
+        "K h S h K S S S",
+        "K h S h K h S h",
+        "K h S h K h S h",
+        "K h S h K h S h",
+        "K h S h K h S S",
+        "K h S h K h S h",
+        "K h S h K h S h",
+        "K h S h K h S h",
+        "K h S h K S S S"
+      ]
+    }
+  }
+}

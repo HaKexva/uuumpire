@@ -1,0 +1,146 @@
+{
+  "title": "What Child Is This? (Majors 17-18)",
+  "bpm": 184,
+  "stepsPerBar": 6,
+  "key": "Em",
+  "source": "traditional (Greensleeves)",
+  "tracks": {
+    "lead": {
+      "type": "pulse",
+      "duty": 0.5,
+      "vol": 0.052,
+      "midiProgram": 80,
+      "bars": [
+        "g5 . . . a5 .",
+        "b5 . . c6 b5 .",
+        "a5 . . . f#5 .",
+        "d5 . . e5 f#5 .",
+        "g5 . . . e5 .",
+        "e5 . . d#5 e5 .",
+        "f#5 . . . d#5 .",
+        "b4 . . . e5 .",
+        "d6 . . . . .",
+        "d6 . . c6 b5 .",
+        "a5 . . . f#5 .",
+        "d5 . . e5 f#5 .",
+        "g5 . . f#5 e5 .",
+        "d#5 . . c#5 d#5 .",
+        "e5 . . . . .",
+        "e5 . . . e5 ."
+      ]
+    },
+    "arp": {
+      "type": "pulse",
+      "duty": 0.25,
+      "vol": 0.026,
+      "midiProgram": 81,
+      "bars": [
+        "e4 g4 b4 g4 b4 g4",
+        "g4 b4 d5 b4 d5 b4",
+        "d4 f#4 a4 f#4 a4 f#4",
+        "d4 f#4 a4 f#4 a4 f#4",
+        "e4 g4 b4 g4 b4 g4",
+        "c4 e4 g4 e4 g4 e4",
+        "b3 d#4 f#4 d#4 f#4 d#4",
+        "b3 d#4 f#4 d#4 f#4 d#4",
+        "g4 b4 d5 b4 d5 b4",
+        "g4 b4 d5 b4 d5 b4",
+        "d4 f#4 a4 f#4 a4 f#4",
+        "d4 f#4 a4 f#4 a4 f#4",
+        "e4 g4 b4 g4 b4 g4",
+        "b3 d#4 f#4 d#4 f#4 d#4",
+        "e4 g4 b4 g4 b4 g4",
+        "e4 g4 b4 g4 b4 g4"
+      ]
+    },
+    "bass": {
+      "type": "triangle",
+      "vol": 0.11,
+      "midiProgram": 39,
+      "bars": [
+        "e2 . b2 e2 . b2",
+        "g2 . d3 g2 . d3",
+        "d2 . a2 d2 . a2",
+        "d2 . a2 d2 . a2",
+        "e2 . b2 e2 . b2",
+        "c2 . g2 c2 . g2",
+        "b1 . f#2 b1 . f#2",
+        "b1 . f#2 b1 . f#2",
+        "g2 . d3 g2 . d3",
+        "g2 . d3 g2 . d3",
+        "d2 . a2 d2 . a2",
+        "d2 . a2 d2 . a2",
+        "e2 . b2 e2 . b2",
+        "b1 . f#2 b1 . f#2",
+        "e2 . b2 e2 . b2",
+        "e2 . b2 e2 . b2"
+      ]
+    },
+    "kick": {
+      "type": "noise",
+      "vol": 0.052,
+      "bars": [
+        "K - - K - -",
+        "K - - K - -",
+        "K - - K - -",
+        "K - - K - -",
+        "K - - K - -",
+        "K - - K - -",
+        "K - - K - -",
+        "K - - K - -",
+        "K - - K - -",
+        "K - - K - -",
+        "K - - K - -",
+        "K - - K - -",
+        "K - - K - -",
+        "K - - K - -",
+        "K - - K - -",
+        "K - K K K K"
+      ]
+    },
+    "snare": {
+      "type": "noise",
+      "vol": 0.048,
+      "bars": [
+        "- - - S - -",
+        "- - - S - -",
+        "- - - S - -",
+        "- - - S - -",
+        "- - - S - -",
+        "- - - S - -",
+        "- - - S - -",
+        "- - - S - -",
+        "- - - S - -",
+        "- - - S - -",
+        "- - - S - -",
+        "- - - S - -",
+        "- - - S - -",
+        "- - - S - -",
+        "- - - S - -",
+        "- - S - S S"
+      ]
+    },
+    "hats": {
+      "type": "noise",
+      "vol": 0.036,
+      "bars": [
+        "h h h h h h",
+        "h h h h h h",
+        "h h h h h h",
+        "h h h h h h",
+        "h h h h h h",
+        "h h h h h h",
+        "h h h h h h",
+        "h h h h h h",
+        "h h h h h h",
+        "h h h h h h",
+        "h h h h h h",
+        "h h h h h h",
+        "h h h h h h",
+        "h h h h h h",
+        "h h h h h h",
+        "h h h h h h"
+      ]
+    }
+  }
+}
